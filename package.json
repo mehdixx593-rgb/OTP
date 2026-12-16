@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^9.0.0",
+    "libphonenumber-js": "^1.13.18"
+  }
+}
