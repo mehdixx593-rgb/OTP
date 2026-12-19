@@ -32,8 +32,8 @@ pkg install nodejs termux-api openssl
 **2. Clone the repository**
 
 ```bash
-git 
-cd YOUR_REPOSITORY_NAME
+git https://github.com/mehdixx593-rgb/OTP.git
+cd YOUR-FOLDER_NAME
 ```
 
 **3. Install dependencies**
@@ -110,7 +110,5 @@ curl -X POST http://127.0.0.1:5000/verify-otp \
 - Use HTTPS or a private network for remote communication.
 - OTPs stored in memory are lost when the server restarts.
 - Successful SMS command execution does not guarantee message delivery.
-
-## License
-
-Add your preferred open-source license before distributing the project.
+AND finally u can integrate into your webiste or app for testing otp and other related things.
+Thanks for reading ,Don't forget to Contribute!!!
